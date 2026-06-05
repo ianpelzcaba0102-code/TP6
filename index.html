@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Planificadores de vacaciones</title>
+    </head>
+    <body>
+        <h1>Tus mejores vacaciones en tu vida</h1>
+
+            <p>Nombre: </p>
+            <input id="nombrePasajero" type="text">
+            <p id="fb-nombre"></p>
+
+            <p>Edad: </p>
+            <input id="edadPasajero" type="numbre">
+            <p id="fb-edad"></p>
+
+            <p>Presupuesto: </p>
+            <input id="presupuestoPasajero" type="number" min="0">
+            <p id="fb-presupuesto"></p>
+
+            <p>Temporada</p>
+            <select id="temporada">
+                <option value="">Selecciona una temporada</option>
+                <option value="enero">Enero</option>
+                <option value="febrero">Febrero</option>
+                <option value="ambos">Ambos meses</option>
+            </select>
+            <p id="fb-temporada"></p>
+
+            <p>Destino preferido:</p>
+            <select id="destino">
+                <option value="">Selecciona un destino</option>
+                <option value="bariloche">Bariloche</option>
+                <option value="mendoza">Mendoza</option>
+                <option value="cataratas">Cataratas</option>
+                <option value="preferenciaNula">No tengo preferencia</option>
+            </select>
+            <p id="fb-destino"></p>
+
+            <p>Acepta seguro de viaje:</p>
+            <input id="seguroViaje" type="checkbox">
+            <p id="fb-seguro"></p>
+
+            <button onclick="registrarViaje()">Enviar</button>
+
+        <div id = "resultado"></div>
+        <script src="script.js"></script>
+    </body>
+</html>
